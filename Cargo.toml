@@ -1,0 +1,13 @@
+[package]
+name = "burn_test"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+burn = {version = "0.21.0-pre.2", features = ["wgpu"]}
+burn-store = "0.21.0-pre.2"
+image = "0.25.10"
+
+
+[build-dependencies]
+burn-onnx = "0.21.0-pre.1"
